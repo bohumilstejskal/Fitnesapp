@@ -1,0 +1,607 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E81713D82E42185700C43E91 /* GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81713D72E42185700C43E91 /* GameModels.swift */; };
+		E82C4BE12E41F09E0009244E /* krokovahraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E82C4BE02E41F09E0009244E /* krokovahraApp.swift */; };
+		E82C4BE32E41F09E0009244E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E82C4BE22E41F09E0009244E /* ContentView.swift */; };
+		E82C4BE52E41F0A00009244E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E82C4BE42E41F0A00009244E /* Assets.xcassets */; };
+		E82C4BE82E41F0A00009244E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E82C4BE72E41F0A00009244E /* Preview Assets.xcassets */; };
+		E82C4BF22E41F0A00009244E /* krokovahraTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E82C4BF12E41F0A00009244E /* krokovahraTests.swift */; };
+		E82C4BFC2E41F0A00009244E /* krokovahraUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E82C4BFB2E41F0A00009244E /* krokovahraUITests.swift */; };
+		E82C4BFE2E41F0A00009244E /* krokovahraUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E82C4BFD2E41F0A00009244E /* krokovahraUITestsLaunchTests.swift */; };
+		E86D55222E43B1AD00C71380 /* AnimationPlayground.swift in Sources */ = {isa = PBXBuildFile; fileRef = E86D55212E43B1AD00C71380 /* AnimationPlayground.swift */; };
+		E86D55262E43B3E700C71380 /* Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = E86D55252E43B3E700C71380 /* Helpers.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E82C4BEE2E41F0A00009244E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E82C4BD52E41F09E0009244E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E82C4BDC2E41F09E0009244E;
+			remoteInfo = krokovahra;
+		};
+		E82C4BF82E41F0A00009244E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E82C4BD52E41F09E0009244E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E82C4BDC2E41F09E0009244E;
+			remoteInfo = krokovahra;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		E81713D72E42185700C43E91 /* GameModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModels.swift; sourceTree = "<group>"; };
+		E82C4BDD2E41F09E0009244E /* krokovahra.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = krokovahra.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E82C4BE02E41F09E0009244E /* krokovahraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = krokovahraApp.swift; sourceTree = "<group>"; };
+		E82C4BE22E41F09E0009244E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E82C4BE42E41F0A00009244E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E82C4BE72E41F0A00009244E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		E82C4BED2E41F0A00009244E /* krokovahraTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = krokovahraTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E82C4BF12E41F0A00009244E /* krokovahraTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = krokovahraTests.swift; sourceTree = "<group>"; };
+		E82C4BF72E41F0A00009244E /* krokovahraUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = krokovahraUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E82C4BFB2E41F0A00009244E /* krokovahraUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = krokovahraUITests.swift; sourceTree = "<group>"; };
+		E82C4BFD2E41F0A00009244E /* krokovahraUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = krokovahraUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		E82C4C0A2E41F1150009244E /* krokovahra.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = krokovahra.entitlements; sourceTree = "<group>"; };
+		E86D55212E43B1AD00C71380 /* AnimationPlayground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationPlayground.swift; sourceTree = "<group>"; };
+		E86D55252E43B3E700C71380 /* Helpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Helpers.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E82C4BDA2E41F09E0009244E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E82C4BEA2E41F0A00009244E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E82C4BF42E41F0A00009244E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E82C4BD42E41F09E0009244E = {
+			isa = PBXGroup;
+			children = (
+				E86D55252E43B3E700C71380 /* Helpers.swift */,
+				E86D55212E43B1AD00C71380 /* AnimationPlayground.swift */,
+				E81713D72E42185700C43E91 /* GameModels.swift */,
+				E82C4BDF2E41F09E0009244E /* krokovahra */,
+				E82C4BF02E41F0A00009244E /* krokovahraTests */,
+				E82C4BFA2E41F0A00009244E /* krokovahraUITests */,
+				E82C4BDE2E41F09E0009244E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E82C4BDE2E41F09E0009244E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E82C4BDD2E41F09E0009244E /* krokovahra.app */,
+				E82C4BED2E41F0A00009244E /* krokovahraTests.xctest */,
+				E82C4BF72E41F0A00009244E /* krokovahraUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E82C4BDF2E41F09E0009244E /* krokovahra */ = {
+			isa = PBXGroup;
+			children = (
+				E82C4C0A2E41F1150009244E /* krokovahra.entitlements */,
+				E82C4BE02E41F09E0009244E /* krokovahraApp.swift */,
+				E82C4BE22E41F09E0009244E /* ContentView.swift */,
+				E82C4BE42E41F0A00009244E /* Assets.xcassets */,
+				E82C4BE62E41F0A00009244E /* Preview Content */,
+			);
+			path = krokovahra;
+			sourceTree = "<group>";
+		};
+		E82C4BE62E41F0A00009244E /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				E82C4BE72E41F0A00009244E /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		E82C4BF02E41F0A00009244E /* krokovahraTests */ = {
+			isa = PBXGroup;
+			children = (
+				E82C4BF12E41F0A00009244E /* krokovahraTests.swift */,
+			);
+			path = krokovahraTests;
+			sourceTree = "<group>";
+		};
+		E82C4BFA2E41F0A00009244E /* krokovahraUITests */ = {
+			isa = PBXGroup;
+			children = (
+				E82C4BFB2E41F0A00009244E /* krokovahraUITests.swift */,
+				E82C4BFD2E41F0A00009244E /* krokovahraUITestsLaunchTests.swift */,
+			);
+			path = krokovahraUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E82C4BDC2E41F09E0009244E /* krokovahra */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E82C4C012E41F0A00009244E /* Build configuration list for PBXNativeTarget "krokovahra" */;
+			buildPhases = (
+				E82C4BD92E41F09E0009244E /* Sources */,
+				E82C4BDA2E41F09E0009244E /* Frameworks */,
+				E82C4BDB2E41F09E0009244E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = krokovahra;
+			productName = krokovahra;
+			productReference = E82C4BDD2E41F09E0009244E /* krokovahra.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E82C4BEC2E41F0A00009244E /* krokovahraTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E82C4C042E41F0A00009244E /* Build configuration list for PBXNativeTarget "krokovahraTests" */;
+			buildPhases = (
+				E82C4BE92E41F0A00009244E /* Sources */,
+				E82C4BEA2E41F0A00009244E /* Frameworks */,
+				E82C4BEB2E41F0A00009244E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E82C4BEF2E41F0A00009244E /* PBXTargetDependency */,
+			);
+			name = krokovahraTests;
+			productName = krokovahraTests;
+			productReference = E82C4BED2E41F0A00009244E /* krokovahraTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E82C4BF62E41F0A00009244E /* krokovahraUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E82C4C072E41F0A00009244E /* Build configuration list for PBXNativeTarget "krokovahraUITests" */;
+			buildPhases = (
+				E82C4BF32E41F0A00009244E /* Sources */,
+				E82C4BF42E41F0A00009244E /* Frameworks */,
+				E82C4BF52E41F0A00009244E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E82C4BF92E41F0A00009244E /* PBXTargetDependency */,
+			);
+			name = krokovahraUITests;
+			productName = krokovahraUITests;
+			productReference = E82C4BF72E41F0A00009244E /* krokovahraUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E82C4BD52E41F09E0009244E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					E82C4BDC2E41F09E0009244E = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					E82C4BEC2E41F0A00009244E = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = E82C4BDC2E41F09E0009244E;
+					};
+					E82C4BF62E41F0A00009244E = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = E82C4BDC2E41F09E0009244E;
+					};
+				};
+			};
+			buildConfigurationList = E82C4BD82E41F09E0009244E /* Build configuration list for PBXProject "krokovahra" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E82C4BD42E41F09E0009244E;
+			productRefGroup = E82C4BDE2E41F09E0009244E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E82C4BDC2E41F09E0009244E /* krokovahra */,
+				E82C4BEC2E41F0A00009244E /* krokovahraTests */,
+				E82C4BF62E41F0A00009244E /* krokovahraUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E82C4BDB2E41F09E0009244E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E82C4BE82E41F0A00009244E /* Preview Assets.xcassets in Resources */,
+				E82C4BE52E41F0A00009244E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E82C4BEB2E41F0A00009244E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E82C4BF52E41F0A00009244E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E82C4BD92E41F09E0009244E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E82C4BE32E41F09E0009244E /* ContentView.swift in Sources */,
+				E86D55222E43B1AD00C71380 /* AnimationPlayground.swift in Sources */,
+				E81713D82E42185700C43E91 /* GameModels.swift in Sources */,
+				E86D55262E43B3E700C71380 /* Helpers.swift in Sources */,
+				E82C4BE12E41F09E0009244E /* krokovahraApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E82C4BE92E41F0A00009244E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E82C4BF22E41F0A00009244E /* krokovahraTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E82C4BF32E41F0A00009244E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E82C4BFE2E41F0A00009244E /* krokovahraUITestsLaunchTests.swift in Sources */,
+				E82C4BFC2E41F0A00009244E /* krokovahraUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E82C4BEF2E41F0A00009244E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E82C4BDC2E41F09E0009244E /* krokovahra */;
+			targetProxy = E82C4BEE2E41F0A00009244E /* PBXContainerItemProxy */;
+		};
+		E82C4BF92E41F0A00009244E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E82C4BDC2E41F09E0009244E /* krokovahra */;
+			targetProxy = E82C4BF82E41F0A00009244E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E82C4BFF2E41F0A00009244E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E82C4C002E41F0A00009244E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E82C4C022E41F0A00009244E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = krokovahra/krokovahra.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"krokovahra/Preview Content\"";
+				DEVELOPMENT_TEAM = AGVU3JAD97;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "pořtebuji svolení";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mojefirma.krokovahra;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E82C4C032E41F0A00009244E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = krokovahra/krokovahra.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"krokovahra/Preview Content\"";
+				DEVELOPMENT_TEAM = AGVU3JAD97;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "pořtebuji svolení";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mojefirma.krokovahra;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E82C4C052E41F0A00009244E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mojefirma.krokovahraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/krokovahra.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/krokovahra";
+			};
+			name = Debug;
+		};
+		E82C4C062E41F0A00009244E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mojefirma.krokovahraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/krokovahra.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/krokovahra";
+			};
+			name = Release;
+		};
+		E82C4C082E41F0A00009244E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mojefirma.krokovahraUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = krokovahra;
+			};
+			name = Debug;
+		};
+		E82C4C092E41F0A00009244E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mojefirma.krokovahraUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = krokovahra;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E82C4BD82E41F09E0009244E /* Build configuration list for PBXProject "krokovahra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E82C4BFF2E41F0A00009244E /* Debug */,
+				E82C4C002E41F0A00009244E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E82C4C012E41F0A00009244E /* Build configuration list for PBXNativeTarget "krokovahra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E82C4C022E41F0A00009244E /* Debug */,
+				E82C4C032E41F0A00009244E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E82C4C042E41F0A00009244E /* Build configuration list for PBXNativeTarget "krokovahraTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E82C4C052E41F0A00009244E /* Debug */,
+				E82C4C062E41F0A00009244E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E82C4C072E41F0A00009244E /* Build configuration list for PBXNativeTarget "krokovahraUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E82C4C082E41F0A00009244E /* Debug */,
+				E82C4C092E41F0A00009244E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E82C4BD52E41F09E0009244E /* Project object */;
+}
